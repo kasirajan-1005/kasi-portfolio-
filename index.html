@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kasi Rajan | Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Kasi Rajan, an aspiring software developer and web developer from Tamil Nadu, India."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="#home">
+          <span class="brand-mark">KR</span>
+          <span class="brand-text">Kasi Rajan</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+            <span class="theme-toggle__icon">☾</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-backdrop" aria-hidden="true">
+          <span class="glow glow-one"></span>
+          <span class="glow glow-two"></span>
+          <span class="grid-pattern"></span>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Tamil Nadu, India</p>
+            <h1>Kasi Rajan</h1>
+            <p class="hero-role">Aspiring Software Developer / Web Developer</p>
+            <p class="hero-tagline">
+              Passionate about building web applications that feel modern, useful, and easy to use.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">View Projects</a>
+              <a class="button button-secondary" href="#contact">Contact Me</a>
+            </div>
+
+            <div class="hero-highlights">
+              <article>
+                <strong>Frontend Focus</strong>
+                <span>Learning to build responsive and interactive experiences.</span>
+              </article>
+              <article>
+                <strong>Continuous Growth</strong>
+                <span>Improving practical skills with projects and AI-assisted learning.</span>
+              </article>
+            </div>
+          </div>
+
+          <aside class="hero-card reveal" aria-label="Profile summary">
+            <figure class="profile-visual">
+              <img class="profile-photo" src="profile-photo.jpg" alt="Profile photo of Kasi Rajan">
+              <figcaption class="profile-badge">Aspiring Web Developer</figcaption>
+            </figure>
+            <div class="hero-card__top">
+              <span class="status-dot"></span>
+              <p>Open to learning, internships, and future IT opportunities</p>
+            </div>
+            <div class="hero-card__body">
+              <div class="stat-card">
+                <span class="stat-card__label">Primary Goal</span>
+                <strong>Build strong web development fundamentals</strong>
+              </div>
+              <div class="stat-card">
+                <span class="stat-card__label">Current Stack</span>
+                <strong>HTML, CSS, JavaScript, React native,typescript, Node.js, SQLite</strong>
+              </div>
+              <div class="stat-card">
+                <span class="stat-card__label">Approach</span>
+                <strong>Learn fast, practice consistently, improve with each project</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container section-grid about-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Me</p>
+            <h2>Building real skills one project at a time</h2>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              I am Kasi Rajan, an aspiring  developer from Tamil Nadu who is learning web development with the
+              help of AI tools, hands-on practice, and project-based learning. I enjoy turning ideas into clean,
+              responsive web interfaces while steadily improving my coding skills.
+            </p>
+            <p>
+              My current focus is strengthening my frontend and backend basics, gaining confidence with practical
+              development workflows, and preparing for opportunities in the IT industry where I can keep learning
+              and contribute to real products.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal center-heading">
+            <p class="eyebrow">Skills</p>
+            <h2>Tools I am actively learning and improving</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-card__header">
+                <h3>HTML</h3>
+                <span>90%</span>
+              </div>
+              <p>Creating structured, semantic, and accessible page layouts.</p>
+              <div class="progress-bar" aria-label="HTML skill level">
+                <span style="--progress: 90%;"></span>
+              </div>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__header">
+                <h3>CSS</h3>
+                <span>85%</span>
+              </div>
+              <p>Designing responsive interfaces with modern layouts, gradients, and animation.</p>
+              <div class="progress-bar" aria-label="CSS skill level">
+                <span style="--progress: 85%;"></span>
+              </div>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__header">
+                <h3>JavaScript</h3>
+                <span>78%</span>
+              </div>
+              <p>Adding interactivity, dynamic UI behavior, and user-friendly experiences.</p>
+              <div class="progress-bar" aria-label="JavaScript skill level">
+                <span style="--progress: 78%;"></span>
+              </div>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__header">
+                <h3>Node.js</h3>
+                <span>55%</span>
+              </div>
+              <p>Learning backend basics, routing, and simple server-side application logic.</p>
+              <div class="progress-bar" aria-label="Node.js skill level">
+                <span style="--progress: 55%;"></span>
+              </div>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card__header">
+                <h3>SQLite</h3>
+                <span>60%</span>
+              </div>
+              <p>Working with lightweight databases for small projects and data storage.</p>
+              <div class="progress-bar" aria-label="SQLite skill level">
+                <span style="--progress: 60%;"></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal center-heading">
+            <p class="eyebrow">Projects</p>
+            <h2>A project that reflects my practical learning</h2>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <div class="project-card__content">
+                <p class="project-label">Featured Project</p>
+                <h3>Student Management System</h3>
+                <p>
+                  A web-based application designed to manage student details, organize records, and simplify basic
+                  academic data handling. This project helped me practice structured UI design, JavaScript logic,
+                  and working with a database-driven mindset.
+                </p>
+                <div class="project-tags" aria-label="Project technologies">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>SQLite</span>
+                </div>
+              </div>
+
+              <div class="project-card__actions">
+                <a
+                  class="button button-primary"
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="GitHub project link placeholder"
+                >
+                  GitHub
+                </a>
+                <a
+                  class="button button-secondary"
+                  href="https://students-management-system-k402.onrender.com/index.html"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Live demo link placeholder"
+                >
+                  Live Demo
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-panel reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s connect and build something meaningful</h2>
+            <p>
+              I am open to networking, collaboration, and future opportunities where I can grow as a developer.
+            </p>
+
+            <div class="contact-list">
+              <a class="contact-item" href="mailto:kasinm9578@gmail.com">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img" focusable="false">
+                    <path d="M3 5.75A2.75 2.75 0 0 1 5.75 3h12.5A2.75 2.75 0 0 1 21 5.75v12.5A2.75 2.75 0 0 1 18.25 21H5.75A2.75 2.75 0 0 1 3 18.25zm2.2-.25 6.33 5.12a.75.75 0 0 0 .94 0L18.8 5.5zM19.5 7l-6.09 4.92a2.25 2.25 0 0 1-2.82 0L4.5 7v11.25c0 .69.56 1.25 1.25 1.25h12.5c.69 0 1.25-.56 1.25-1.25z"></path>
+                  </svg>
+                </span>
+                <span>kasinm9578@gmail.com</span>
+              </a>
+              <a class="contact-item" href="tel:+917639750631">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img" focusable="false">
+                    <path d="M6.62 10.79a15.54 15.54 0 0 0 6.59 6.59l2.2-2.2a1.5 1.5 0 0 1 1.54-.36c1.12.37 2.33.57 3.55.57A1.5 1.5 0 0 1 22 16.89V20A1.5 1.5 0 0 1 20.5 21C10.84 21 3 13.16 3 3.5A1.5 1.5 0 0 1 4.5 2H7.6a1.5 1.5 0 0 1 1.49 1.27c.13 1.21.32 2.42.58 3.56a1.5 1.5 0 0 1-.38 1.53z"></path>
+                  </svg>
+                </span>
+                <span>+91 76397 50631</span>
+              </a>
+              <a
+                class="contact-item contact-item--whatsapp"
+                href="https://wa.me/917639750631"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img" focusable="false">
+                    <path d="M19.05 4.94A9.9 9.9 0 0 0 12.02 2 9.96 9.96 0 0 0 2.07 12a9.9 9.9 0 0 0 1.36 5.01L2 22l5.13-1.34A9.96 9.96 0 0 0 22 12a9.9 9.9 0 0 0-2.95-7.06M12.02 20.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.05.8.81-2.97-.2-.3a8.22 8.22 0 1 1 6.92 3.79m4.5-6.12c-.25-.13-1.47-.73-1.7-.81-.23-.09-.4-.13-.57.13s-.65.81-.8.98c-.15.16-.29.18-.54.06a6.74 6.74 0 0 1-1.98-1.22 7.46 7.46 0 0 1-1.37-1.7c-.15-.25-.02-.39.11-.52.11-.11.25-.29.38-.43.12-.15.16-.25.24-.41.08-.16.04-.31-.02-.43-.07-.13-.57-1.38-.78-1.89-.21-.5-.42-.43-.57-.44h-.49c-.16 0-.43.06-.65.31s-.85.83-.85 2.03.87 2.35.99 2.52c.12.16 1.72 2.63 4.17 3.69.58.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.47-.6 1.68-1.18s.21-1.07.15-1.18c-.06-.1-.22-.16-.47-.28"></path>
+                  </svg>
+                </span>
+                <span>Chat on WhatsApp</span>
+              </a>
+              <div class="contact-item contact-item--static">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img" focusable="false">
+                    <path d="M12 2a7 7 0 0 1 7 7c0 4.97-5.1 11.2-6.15 12.43a1.1 1.1 0 0 1-1.7 0C10.1 20.2 5 13.97 5 9a7 7 0 0 1 7-7m0 9.5A2.5 2.5 0 1 0 12 6.5a2.5 2.5 0 0 0 0 5"></path>
+                  </svg>
+                </span>
+                <span>Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <div class="location-map" aria-label="Map showing Tamil Nadu, India">
+              <div class="location-map__header">
+                <strong>Current Location</strong>
+                <span>Tamil Nadu, India</span>
+              </div>
+              <iframe
+                title="Map of Tamil Nadu, India"
+                src="https://www.google.com/maps?q=Tamil+Nadu,+India&z=7&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required>
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="your@email.com" required>
+            </label>
+
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="Tell me about your project or opportunity" required></textarea>
+            </label>
+
+            <button class="button button-primary" type="submit">Send Message</button>
+            <p class="form-message" id="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Kasi Rajan. Crafted with curiosity and consistency.</p>
+        <div class="footer-links">
+          <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub profile placeholder">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile placeholder">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
